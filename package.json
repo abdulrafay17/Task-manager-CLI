@@ -1,5 +1,5 @@
 {
-  "name": "@mr.rafay/task-manager-cli",
+  "name": "task-manager-cli",
   "version": "1.0.0",
   "description": "Simple CLI task manager",
   "main": "task.js",
