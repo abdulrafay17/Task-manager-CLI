@@ -1,4 +1,4 @@
-# task-manager-cli 📋
+# tasklist-terminal 
 
 A simple, lightweight command-line task manager that lets you create and manage task lists stored as local JSON files — no database, no setup, just your terminal.
 
@@ -7,7 +7,7 @@ A simple, lightweight command-line task manager that lets you create and manage 
 ## Installation
 
 ```bash
-npm install -g task-manager-cli
+npm install -g tasklist-terminal
 ```
 
 After installing, the `taskcli` command will be available globally.

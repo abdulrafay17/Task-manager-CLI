@@ -1,16 +1,20 @@
 {
-  "name": "task-manager-cli",
+  "name": "tasklist-terminal",
   "version": "1.0.0",
   "description": "Simple CLI task manager",
   "main": "task.js",
   "bin": {
-    "taskcli": "./task.js"
+    "taskcli": "task.js"
   },
   "scripts": {
     "test": "echo \"No test specified\""
   },
-  "keywords": ["cli", "task", "node"],
-  "author": "Your Name",
+  "keywords": [
+    "cli",
+    "task",
+    "node"
+  ],
+  "author": "RAFAY",
   "license": "ISC",
   "type": "module"
 }
